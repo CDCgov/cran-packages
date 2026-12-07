@@ -30,7 +30,7 @@ Unless you expect or know the file to have moved locations, the default
 `url` should be fine. Unless you want to try different search patterns,
 the default `regex` should be fine.
 
-This table was last updated on 2026-11-30 at 08:13 UTC.
+This table was last updated on 2026-12-07 at 08:02 UTC.
 
 ``` r
 remotes::install_github("CDCgov/cran-packages")
